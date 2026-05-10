@@ -10,7 +10,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Service Area",
   description:
-    "Super Service Roofing serves Tulare, Kings, Fresno, and Kern Counties in Central California. See if we cover your city.",
+    "Super Service Roofing serves Avenal, Visalia & surrounding Central California — Kings, Tulare, Fresno, and Kern Counties. See if we cover your city.",
 };
 
 export default function ServiceAreaPage() {
@@ -19,16 +19,18 @@ export default function ServiceAreaPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative pt-36 pb-20 bg-surface overflow-hidden">
+      <section className="relative pt-36 pb-24 overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1920&q=80"
-            alt="Central Valley California aerial view"
+            src="https://images.unsplash.com/photo-1764344888525-fb04fc4244ad?auto=format&fit=crop&w=1920&q=80"
+            alt="California residential neighborhood"
             fill
-            className="object-cover opacity-8"
+            priority
+            className="object-cover object-center"
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-surface/90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-surface-base via-surface-base/88 to-surface-base/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-base via-transparent to-surface-base/30" />
         </div>
         <div className="relative z-10 max-w-[1280px] mx-auto px-6">
           <AnimatedSection>
@@ -46,7 +48,7 @@ export default function ServiceAreaPage() {
           </AnimatedSection>
           <AnimatedSection delay={0.2}>
             <p className="text-lg text-on-surface-variant font-light max-w-xl mb-8" style={{ fontFamily: "var(--font-body)" }}>
-              We cover a 50-mile radius from Tulare across four counties, bringing the
+              We cover a 50-mile radius from Avenal across four counties, bringing the
               same quality and personal service to every community we serve.
             </p>
           </AnimatedSection>

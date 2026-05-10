@@ -55,7 +55,7 @@ export default function Header() {
 
           {/* Desktop Nav */}
           <nav className="hidden lg:flex items-center gap-1">
-            {NAV_LINKS.filter((l) => l.label !== "Home").map((link) => {
+            {NAV_LINKS.map((link) => {
               const active =
                 pathname === link.href ||
                 (link.href !== "/" && pathname.startsWith(link.href));

@@ -37,13 +37,13 @@ const libreBaskerville = Libre_Baskerville({
 
 export const metadata: Metadata = {
   title: {
-    default: "Super Service Roofing | Tulare, CA",
+    default: "Super Service Roofing | Avenal, CA",
     template: "%s | Super Service Roofing",
   },
   description:
-    "Family-owned roofing experts serving Tulare, Visalia & Central Valley. Roof installation, repair, replacement & 24/7 emergency service. Licensed & insured. 5.0★ rated.",
+    "Family-owned roofing experts serving Avenal, Visalia & Central Valley. Roof installation, repair, replacement & 24/7 emergency service. Licensed & insured. 5.0★ rated.",
   keywords: [
-    "roofing Tulare CA",
+    "roofing Avenal CA",
     "roof repair Visalia",
     "roof replacement Central Valley",
     "emergency roofing California",

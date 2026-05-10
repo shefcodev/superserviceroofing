@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Phone, MapPin, Clock, Shield } from "lucide-react";
 import { BUSINESS } from "@/lib/data";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -7,7 +8,7 @@ import ContactForm from "@/components/contact/ContactForm";
 export const metadata: Metadata = {
   title: "Contact & Free Quote",
   description:
-    "Request a free roofing estimate from Super Service Roofing. Serving Tulare, Visalia & Central Valley. No pressure, honest advice.",
+    "Request a free roofing estimate from Super Service Roofing. Serving Avenal, Visalia & Central Valley. No pressure, honest advice.",
 };
 
 const CONTACT_CARDS = [
@@ -29,7 +30,7 @@ const CONTACT_CARDS = [
     icon: MapPin,
     title: "Service Area",
     value: "Central Valley, CA",
-    sub: "50-mile radius from Tulare",
+    sub: "50-mile radius from Avenal",
     href: "/service-area",
   },
   {
@@ -45,8 +46,20 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <section className="pt-36 pb-20 bg-surface-low">
-        <div className="max-w-[1280px] mx-auto px-6">
+      <section className="relative pt-36 pb-24 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="https://images.unsplash.com/photo-1681049400158-0ff6249ac315?auto=format&fit=crop&w=1920&q=80"
+            alt="Roofing crew on a residential rooftop"
+            fill
+            priority
+            className="object-cover object-center"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-surface-base via-surface-base/88 to-surface-base/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-base via-transparent to-surface-base/30" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-6">
           <AnimatedSection>
             <p className="text-xs font-semibold tracking-[0.18em] uppercase text-brand-accent mb-3" style={{ fontFamily: "var(--font-body)" }}>
               Free Estimates

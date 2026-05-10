@@ -12,8 +12,8 @@ export default function CTABanner() {
       {/* Background */}
       <div className="absolute inset-0">
         <Image
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80"
-          alt="Roofing work in progress"
+          src="https://images.unsplash.com/photo-1763665814538-8ba04597286c?auto=format&fit=crop&w=1920&q=80"
+          alt="Roofers installing new roof tiles"
           fill
           className="object-cover object-center"
           sizes="100vw"
@@ -111,7 +111,7 @@ export default function CTABanner() {
           className="text-xs text-on-surface-variant mt-6"
           style={{ fontFamily: "var(--font-body)" }}
         >
-          48-hour on-site response guaranteed · Serving Tulare, Kings, Fresno & Kern Counties
+          48-hour on-site response guaranteed · Serving Avenal, Visalia & surrounding Central California
         </motion.p>
       </div>
     </section>

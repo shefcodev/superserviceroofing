@@ -158,7 +158,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-outline-variant/20 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-on-surface-variant" style={{ fontFamily: "var(--font-body)" }}>
-            © {year} {BUSINESS.name}. All rights reserved. Tulare, CA.
+            © {year} {BUSINESS.name}. All rights reserved. Avenal, CA.
           </p>
           <div className="flex items-center gap-4">
             {["Privacy Policy", "Terms of Service"].map((item) => (

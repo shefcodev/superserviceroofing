@@ -7,7 +7,13 @@
       "WebFetch(domain:contribution.usercontent.google.com)",
       "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
       "Bash(npm install *)",
-      "Bash(npx tsc *)"
+      "Bash(npx tsc *)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(grep -qE \"error TS|^$\" \"C:/Users/Shefco/AppData/Local/Temp/claude/C--Users-Shefco-Documents-b2b-web-super-service/f5d53853-a653-4586-b88d-5cd3b9eb4077/tasks/bvu7fbdbd.output\")",
+      "Bash(npm run *)",
+      "Bash(node_modules/.bin/next build *)",
+      "WebFetch(domain:unsplash.com)",
+      "PowerShell(Get-Process *)"
     ]
   }
 }

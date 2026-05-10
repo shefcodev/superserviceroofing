@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Star, Quote } from "lucide-react";
 import { TESTIMONIALS, BUSINESS } from "@/lib/data";
 import AnimatedSection from "@/components/ui/AnimatedSection";
@@ -14,8 +15,20 @@ export default function ReviewsPage() {
   return (
     <>
       {/* Page Hero */}
-      <section className="pt-36 pb-20 bg-surface-low">
-        <div className="max-w-[1280px] mx-auto px-6">
+      <section className="relative pt-36 pb-24 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+            alt="Happy homeowners in front of their newly roofed home"
+            fill
+            priority
+            className="object-cover object-center"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-surface-base via-surface-base/88 to-surface-base/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-base via-transparent to-surface-base/30" />
+        </div>
+        <div className="relative z-10 max-w-[1280px] mx-auto px-6">
           <AnimatedSection>
             <p className="text-xs font-semibold tracking-[0.18em] uppercase text-brand-accent mb-3" style={{ fontFamily: "var(--font-body)" }}>
               What Clients Say

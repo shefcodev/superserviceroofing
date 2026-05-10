@@ -102,7 +102,7 @@ export default function ContactForm() {
         </label>
         <input
           type="text"
-          placeholder="123 Main St, Tulare, CA"
+          placeholder="123 Main St, Avenal, CA"
           className="w-full px-4 py-3 rounded bg-surface-high border border-outline-variant/40 text-on-surface text-sm placeholder:text-outline focus:outline-none focus:border-brand-accent transition-colors"
           style={{ fontFamily: "var(--font-body)" }}
         />

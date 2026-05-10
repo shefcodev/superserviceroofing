@@ -10,7 +10,7 @@ import { BUSINESS } from "@/lib/data";
 export const metadata: Metadata = {
   title: "About George",
   description:
-    "Meet George, the founder of Super Service Roofing. A family business built on honesty, craftsmanship, and community in Tulare, CA.",
+    "Meet George, the founder of Super Service Roofing. A family business built on honesty, craftsmanship, and community in Avenal, CA.",
 };
 
 const MILESTONES = [
@@ -22,7 +22,7 @@ const MILESTONES = [
   {
     year: "2021",
     title: "Expanded to 4 Counties",
-    description: "Growing demand extended service coverage across Tulare, Kings, Fresno, and Kern counties.",
+    description: "Growing demand extended service coverage across Kings, Tulare, Fresno, and Kern counties.",
   },
   {
     year: "2023",
@@ -47,9 +47,18 @@ export default function AboutPage() {
   return (
     <>
       {/* Page Hero */}
-      <section className="relative pt-36 pb-20 bg-surface overflow-hidden">
-        <div className="absolute inset-0 opacity-5">
-          <div className="absolute inset-0" style={{ backgroundImage: "radial-gradient(circle at 30% 50%, #c9541e 0%, transparent 50%)" }} />
+      <section className="relative pt-36 pb-24 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="https://images.unsplash.com/photo-1755168648692-ef8937b7e63e?auto=format&fit=crop&w=1920&q=80"
+            alt="Super Service Roofing crew on a residential roof"
+            fill
+            priority
+            className="object-cover object-center"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-surface-base via-surface-base/88 to-surface-base/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-base via-transparent to-surface-base/30" />
         </div>
         <div className="relative z-10 max-w-[1280px] mx-auto px-6">
           <AnimatedSection>
@@ -77,8 +86,8 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="h-[540px] rounded-lg overflow-hidden border border-outline-variant/20">
                   <Image
-                    src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=900&q=80"
-                    alt="George and his father at Super Service Roofing"
+                    src="https://images.unsplash.com/photo-1755168648692-ef8937b7e63e?auto=format&fit=crop&w=900&q=80"
+                    alt="Super Service Roofing crew working on a residential roof"
                     fill
                     className="object-cover object-top"
                     sizes="(max-width: 1024px) 100vw, 50vw"

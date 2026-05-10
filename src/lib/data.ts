@@ -3,11 +3,12 @@ export const BUSINESS = {
   phone: "(559) 368-6810",
   phoneHref: "tel:5593686810",
   email: "info@superserviceroofing.com",
-  address: "Tulare, CA 93274",
+  website: "superserviceroofing.com",
+  address: "Avenal, CA 93204",
   license: "#12345678",
   founded: 2019,
   rating: 5.0,
-  reviewCount: 22,
+  reviewCount: 15,
   tagline: "Roofing Done Right. By People You Can Trust.",
 };
 
@@ -29,7 +30,7 @@ export const SERVICES = [
       "Leaks don't wait for business hours. Our rapid-response team handles storm damage, structural failures, and severe leaking with immediate tarping, assessments, and insurance documentation.",
     icon: "Zap",
     image:
-      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=800&q=80",
     features: [
       "Storm damage response",
       "Emergency tarping",
@@ -45,7 +46,7 @@ export const SERVICES = [
       "Proactive maintenance through a thorough 50-point evaluation covering shingles, flashing, gutters, and structural integrity — catching problems before they become costly.",
     icon: "Search",
     image:
-      "https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1758997508217-eec3367c268c?auto=format&fit=crop&w=800&q=80",
     features: [
       "Shingle assessment",
       "Flashing inspection",
@@ -61,7 +62,7 @@ export const SERVICES = [
       "Premium roofing systems for new residential construction with custom material selection, precision decking, and a lifetime workmanship warranty you can rely on.",
     icon: "Home",
     image:
-      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1681049400158-0ff6249ac315?auto=format&fit=crop&w=800&q=80",
     features: [
       "Custom material selection",
       "Precision decking",
@@ -77,7 +78,7 @@ export const SERVICES = [
       "Full tear-off and modernization with eco-friendly debris removal, optimized ventilation, and energy-efficient underlayment to bring your home into the 21st century.",
     icon: "RefreshCw",
     image:
-      "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&w=800&q=80",
     features: [
       "Complete tear-off",
       "Eco-friendly debris removal",
@@ -93,7 +94,7 @@ export const SERVICES = [
       "From a single damaged shingle to persistent mystery leaks, our surgical approach to repair uses precision leak detection, exact material matching, and flashing restoration.",
     icon: "Wrench",
     image:
-      "https://images.unsplash.com/photo-1523217582562-09d0def993a6?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1635424709870-cdc6e64f0e20?auto=format&fit=crop&w=800&q=80",
     features: [
       "Precision leak detection",
       "Material color matching",
@@ -109,7 +110,7 @@ export const SERVICES = [
       "Professional gutter cleaning, alignment, re-pitching, and seamless aluminum upgrades with leaf guard systems that keep water flowing away from your foundation.",
     icon: "Droplets",
     image:
-      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1769164720530-a4f06baf3eeb?auto=format&fit=crop&w=800&q=80",
     features: [
       "Seamless aluminum gutters",
       "Leaf guard systems",
@@ -204,10 +205,10 @@ export const SERVICE_AREAS = {
     "Woodlake",
   ],
   "Kings County": [
+    "Avenal",
     "Hanford",
     "Lemoore",
     "Corcoran",
-    "Avenal",
     "Armona",
     "Stratford",
   ],
@@ -250,7 +251,7 @@ export const PROCESS_STEPS = [
 
 export const TRUST_STATS = [
   { value: "5.0", label: "Google Rating", icon: "Star" },
-  { value: "22+", label: "Verified Reviews", icon: "MessageSquare" },
+  { value: "15+", label: "Verified Reviews", icon: "MessageSquare" },
   { value: "4", label: "Counties Served", icon: "MapPin" },
   { value: "24/7", label: "Emergency Response", icon: "Clock" },
 ];

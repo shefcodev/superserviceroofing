@@ -23,8 +23,8 @@ export default function AboutPreview() {
             <div className="relative">
               <div className="relative h-[500px] rounded-lg overflow-hidden border border-outline-variant/20">
                 <Image
-                  src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=900&q=80"
-                  alt="George and his father — Super Service Roofing team"
+                  src="https://images.unsplash.com/photo-1755168648692-ef8937b7e63e?auto=format&fit=crop&w=900&q=80"
+                  alt="Super Service Roofing crew working on a residential roof"
                   fill
                   className="object-cover object-top"
                   sizes="(max-width: 1024px) 100vw, 50vw"

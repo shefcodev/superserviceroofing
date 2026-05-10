@@ -18,8 +18,8 @@ export default function Hero() {
       {/* Background image */}
       <div className="absolute inset-0">
         <Image
-          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1920&q=85"
-          alt="Beautiful home with premium roofing"
+          src="https://images.unsplash.com/photo-1735987928098-c512af56d1a9?auto=format&fit=crop&w=1920&q=85"
+          alt="California residential home with quality roof"
           fill
           priority
           className="object-cover object-center"
@@ -45,7 +45,7 @@ export default function Hero() {
               className="text-xs font-semibold tracking-[0.2em] uppercase text-brand-accent"
               style={{ fontFamily: "var(--font-body)" }}
             >
-              Tulare County&apos;s Trusted Roofers
+              Avenal &amp; Central Valley&apos;s Trusted Roofers
             </span>
           </motion.div>
 
@@ -83,7 +83,7 @@ export default function Hero() {
             className="text-lg md:text-xl text-on-surface-variant leading-relaxed mb-10 font-light max-w-xl"
             style={{ fontFamily: "var(--font-body)" }}
           >
-            Family-owned and operated in Tulare since 2019. From emergency
+            Family-owned and operated in Avenal since 2019. From emergency
             repairs to complete replacements — we treat every roof like it&apos;s
             our own family&apos;s home.
           </motion.p>

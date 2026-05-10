@@ -21,15 +21,18 @@ export default function ServicesPage() {
   return (
     <>
       {/* Page Hero */}
-      <section className="relative pt-36 pb-20 bg-surface-low overflow-hidden">
+      <section className="relative pt-36 pb-24 overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=1920&q=80"
-            alt="Roofing services background"
+            src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=1920&q=80"
+            alt="Roofer working on a residential roof"
             fill
-            className="object-cover opacity-10"
+            priority
+            className="object-cover object-center"
             sizes="100vw"
           />
+          <div className="absolute inset-0 bg-gradient-to-r from-surface-base via-surface-base/88 to-surface-base/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-surface-base via-transparent to-surface-base/30" />
         </div>
         <div className="relative z-10 max-w-[1280px] mx-auto px-6">
           <AnimatedSection>
